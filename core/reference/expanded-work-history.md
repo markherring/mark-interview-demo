@@ -36,22 +36,6 @@ Pachyderm delivers an enterprise MLOps platform for reproducible ML pipelines, d
 
 ---
 
-## Twingate (Contract) — Chief Marketing Officer
-**Oct 2021 – Dec 2021** • **Tenure: 3 mos**
-
-**Company Overview:**
-Twingate is a Zero Trust Network Access platform positioned as a modern VPN replacement for SMB and mid-market organizations.
-
-**Key Impact:**
-- Scaled pipeline per quarter **from ~$232k → $1.8M** (+668%) and increased opportunity creation **132%** through improved ICP clarity and stronger inbound + outbound motions.
-- Built outbound as a new growth engine, increasing outbound leads **243%** and outbound-created opportunities **>250%**, establishing a repeatable prospecting playbook.
-- Nearly **doubled overall lead volume** (595 → 1,144) by improving SEO/SEM, refining paid channels, and optimizing content + affiliate programs.
-- Lifted high-intent demo/signups **343% QoQ** and increased inquiries **18% QoQ**, improving funnel velocity and evaluation readiness.
-- Increased outbound SDR productivity **from ~4 → 11 meetings per rep** by optimizing comp, workflows, tooling, and campaign integration.
-- Improved funnel velocity with **~50% of pipeline closing in-quarter**, enhancing revenue capture but requiring tighter forecasting rigor.
-
----
-
 ## Teleport — Chief Marketing Officer
 **Jul 2020 – Aug 2021** • **Tenure: 1 yr 2 mos**
 

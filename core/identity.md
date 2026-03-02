@@ -15,7 +15,7 @@
 - **Data and analytics rigor:** BI integration, attribution modeling, pipeline forecasting, funnel instrumentation — treats marketing as a measurable revenue system
 
 ## Professional Background
-Senior B2B marketing executive with 7+ years as CMO at venture-backed startups (Series A through E) and 10+ years in SVP/VP marketing roles at enterprise platform companies. Career spans Oracle, Sun Microsystems ($1B Java platform), Software AG ($300M+ portfolio), Hortonworks, InfluxData, Teleport, Pachyderm (acquired by HPE), Twingate, and HiveMQ.
+Senior B2B marketing executive with 7+ years as CMO at venture-backed startups (Series A through E) and 10+ years in SVP/VP marketing roles at enterprise platform companies. Career spans Oracle, Sun Microsystems ($1B Java platform), Software AG ($300M+ portfolio), Hortonworks, InfluxData, Teleport, Pachyderm (acquired by HPE), and HiveMQ.
 
 Track record of building and scaling GTM engines across PLG and enterprise-led motions for complex, developer-focused, data, and infrastructure platforms. Proven ability to translate deep technical adoption into forecastable pipeline and revenue — from $1M to $30M ARR at InfluxData, $10M to $30M at HiveMQ, and $20M to $120M at Forte Software. Built marketing teams from scratch (3 to 30-person orgs), scaled SDR organizations, and operated as a hands-on leader who drives execution alongside strategy.
 

@@ -12,7 +12,7 @@ Three priorities in order: positioning, content, pipeline. Everything else flows
 
 ### 1. Brand/Positioning — "Who we are and why we exist"
 
-Before anything else, get alignment on positioning and messaging. At every company I've joined — Twingate, Gravitational, InfluxData — this has been the foundation. If this is done then confirm with C level team we all agree.
+Before anything else, get alignment on positioning and messaging. At every company I've joined — Teleport, HiveMQ, InfluxData — this has been the foundation. If this is done then confirm with C level team we all agree.
 
 **Framework:** Vision, Mission, Values, Personality (VMVP) → positioning → messaging → visual identity.
 
