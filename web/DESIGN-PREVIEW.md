@@ -36,11 +36,11 @@ Visual description of the web interface design.
 │            │                          │            │
 │            │  Available Contexts:     │            │
 │            │                          │            │
-│            │  ┌─[Kore.ai]──────────┐ │            │
+│            │  ┌─[Acme Analytics]──────────┐ │            │
 │            │  │ Enterprise AI...   │ │            │
 │            │  └────────────────────┘ │            │
 │            │                          │            │
-│            │  ┌─[Descript]─────────┐ │            │
+│            │  ┌─[Nova Labs]─────────┐ │            │
 │            │  │ Video editing...   │ │            │
 │            │  └────────────────────┘ │            │
 │            │                          │            │
@@ -60,7 +60,7 @@ Visual description of the web interface design.
 │            │                          │            │
 │            │  ┌────────────────────┐  │            │
 │            │  │ Interview Context: │  │            │
-│            │  │    Kore.ai        │  │            │
+│            │  │    Acme Analytics        │  │            │
 │            │  └────────────────────┘  │            │
 │            │                          │            │
 │            │  Access Password:        │            │
@@ -84,7 +84,7 @@ Visual description of the web interface design.
 │  │                                                                       │ │
 │  │  MARK HERRING              [Photo]         ┌─────────────────────┐  │ │
 │  │  Chief Marketing Officer      MH           │ Interview Context   │  │ │
-│  │  🔗 linkedin.com/in/herringmark            │     Kore.ai        │  │ │
+│  │  🔗 linkedin.com/in/herringmark            │     Acme Analytics        │  │ │
 │  │                                            └─────────────────────┘  │ │
 │  │  ─────────────────────────────────────────────────────────────────  │ │
 │  │  Technically fluent marketing leader with 30+ years building GTM   │ │

@@ -3,8 +3,8 @@ import { NextResponse } from 'next/server'
 // Password mapping per company
 // In production, this should be in environment variables or a secure database
 const COMPANY_PASSWORDS: { [key: string]: string } = {
-  'Kore.ai': process.env.PASSWORD_KOREAI || 'koreai2026',
-  'Descript': process.env.PASSWORD_DESCRIPT || 'descript2026',
+  'Acme Analytics': process.env.PASSWORD_ACME || 'test',
+  'Nova Labs': process.env.PASSWORD_NOVALABS || 'test',
   // Add more companies as needed
 }
 

@@ -1,4 +1,4 @@
-# Suggested Interview Questions - Kore.ai
+# Suggested Interview Questions - Acme Analytics
 
 ## Experience & Background
 - Walk me through your background
@@ -12,11 +12,11 @@
 - How do you position technical AI platforms to non-technical buyers?
 - Tell me about your approach to analyst relations with Gartner and Forrester
 
-## GTM Strategy for Kore.ai
-- How would you approach the first 90 days as CMO at Kore.ai?
+## GTM Strategy for Acme Analytics
+- How would you approach the first 90 days as CMO at Acme Analytics?
 - How do you fix a brand awareness problem?
 - How do you balance technical depth with market accessibility?
-- How would you position Kore.ai against competitors in conversational AI?
+- How would you position Acme Analytics against competitors in conversational AI?
 
 ## Team & Organization
 - How do you prioritize marketing hiring for enterprise platforms?

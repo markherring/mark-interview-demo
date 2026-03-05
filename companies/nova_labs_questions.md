@@ -1,19 +1,19 @@
-# Suggested Interview Questions - Descript
+# Suggested Interview Questions - Nova Labs
 
 ## Building B2B From Scratch
 - How do you build a B2B marketing engine inside a consumer-DNA company?
-- What does the first repeatable sales playbook look like for Descript?
+- What does the first repeatable sales playbook look like for Nova Labs?
 - How do you establish marketing as a strategic voice when the company has never had B2B leadership?
 - How do you move beyond hand-raisers and PQLs to build predictable outbound pipeline?
 
 ## ICP & Segmentation
 - How do you figure out which enterprise buyers actually convert and stick?
-- Why does Apple buy Descript when there are dozens of video editing tools?
+- Why do major tech companies buy Nova Labs when there are dozens of video editing tools?
 - How do you define ICP when enterprise customers span wildly different use cases?
 - How do you decide which verticals to target first — marketing, L&D, sales enablement?
 
 ## PLG + Enterprise Balance
-- How do you scale enterprise without breaking the PLG motion driving $70M ARR?
+- How do you scale enterprise without breaking the PLG motion?
 - How do you handle the $30/month enterprise user problem — big company, small plan?
 - How do you turn PLG usage signals into enterprise pipeline triggers?
 - What's the right balance when sales is targeting 35% of ARR?
@@ -25,7 +25,7 @@
 - How do you work with a sales team that just scaled from 1 to 5 AEs?
 
 ## 90-Day Plan
-- Walk me through your first 90 days as CMO at Descript
+- Walk me through your first 90 days as CMO at Nova Labs
 - What would your diagnostic look like in the first 30 days?
 - What are the first experiments you'd run to figure out what channels work?
 - How do you hit concrete pipeline goals when starting from a blank sheet?

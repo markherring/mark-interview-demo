@@ -6,7 +6,7 @@ I've created a **complete, production-ready web application** for your AI-powere
 
 ### Key Features
 
-✅ **Company-Specific URLs** - Each company gets their own URL (e.g., `/kore.ai`, `/descript`)
+✅ **Company-Specific URLs** - Each company gets their own URL (e.g., `/acme.analytics`, `/nova.labs`)
 ✅ **Password Protection** - Secure access per company, easily changeable
 ✅ **AI-Powered Chat** - Claude API integration with full context loading
 ✅ **Professional Header** - Your name, LinkedIn, company context, bio (+ photo placeholder)
@@ -70,10 +70,10 @@ mark-interview-agent/
 
 ## How It Works
 
-1. **User visits URL**: `yoursite.com/kore.ai`
+1. **User visits URL**: `yoursite.com/acme.analytics`
 2. **Password prompt**: Enters password you shared
 3. **Main interface loads**:
-   - Header shows your info + Kore.ai context
+   - Header shows your info + Acme Analytics context
    - Suggested questions appear in sidebar
    - Chat interface ready for questions
 4. **Ask questions**: Either type or click suggested questions
@@ -140,8 +140,8 @@ You'll get a URL like: `https://mark-interview-agent.vercel.app`
 ### 4. Share with Companies
 
 Send them:
-- **URL**: `https://your-domain.com/kore.ai`
-- **Password**: `koreai2026` (or your custom password)
+- **URL**: `https://your-domain.com/acme.analytics`
+- **Password**: `acme2026` (or your custom password)
 - **Context**: "This is an AI-powered interview experience - ask me anything!"
 
 ## Customization
@@ -150,7 +150,7 @@ Send them:
 
 Edit `.env.local`:
 ```env
-PASSWORD_KOREAI=new_password_here
+PASSWORD_ACME=new_password_here
 ```
 
 For Vercel: Settings → Environment Variables → Edit
@@ -192,8 +192,8 @@ Returns:
 {
   "totalQuestions": 147,
   "byCompany": {
-    "Kore.ai": 89,
-    "Descript": 58
+    "Acme Analytics": 89,
+    "Nova Labs": 58
   },
   "recentActivity": [...]
 }

@@ -76,7 +76,7 @@ function buildSystemPrompt(company: string): string | null {
 
   if (!companyContext) return null
 
-  // Format company name: kore_ai -> Kore.Ai
+  // Format company name: acme_analytics -> Acme.Analytics
   const companyDisplayName = company.replace(/_/g, '.').replace(/\b\w/g, c => c.toUpperCase())
 
   // Replace all placeholders — matching the Python engine behavior

@@ -4,7 +4,7 @@ An AI-powered web interface that allows interviewers to ask questions and get pe
 
 ## Features
 
-- **Company-Specific URLs**: Each company gets a unique URL (e.g., `/kore.ai`, `/descript`)
+- **Company-Specific URLs**: Each company gets a unique URL (e.g., `/acme.analytics`, `/nova.labs`)
 - **Password Protection**: Secure access per company with changeable passwords
 - **AI-Powered Responses**: Uses Claude API to provide contextual, company-specific answers
 - **Suggested Questions**: Organized by category to help guide the conversation
@@ -72,7 +72,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
    - Go to your project in Vercel Dashboard
    - Navigate to Settings → Environment Variables
    - Add `ANTHROPIC_API_KEY` with your API key
-   - Add company passwords if desired (e.g., `PASSWORD_KOREAI`)
+   - Add company passwords if desired (e.g., `PASSWORD_ACME`)
 
 4. **Deploy to Production**:
    ```bash
@@ -170,7 +170,7 @@ const maxQuestions = 50  // Change this number
 
 ### Context Not Loading
 - Verify context files exist in `../contexts/`
-- Check file naming: should be lowercase with underscores (e.g., `kore_ai.md`)
+- Check file naming: should be lowercase with underscores (e.g., `acme_analytics.md`)
 
 ### Password Not Working
 - Check `.env.local` has the correct password

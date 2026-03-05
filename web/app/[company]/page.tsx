@@ -24,7 +24,7 @@ export default function InterviewPage({ params }: { params: { company: string } 
   const maxQuestions = 50
 
   const companyName = decodeURIComponent(params.company)
-    .split('-')
+    .split(/[-.]/)
     .map(word => word.charAt(0).toUpperCase() + word.slice(1))
     .join(' ')
 

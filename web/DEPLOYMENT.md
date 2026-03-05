@@ -41,8 +41,8 @@ In the Vercel project settings, add:
 
 ```
 ANTHROPIC_API_KEY=sk-ant-your-key-here
-PASSWORD_KOREAI=your_koreai_password
-PASSWORD_DESCRIPT=your_descript_password
+PASSWORD_ACME=your_acme_password
+PASSWORD_NOVALABS=your_novalabs_password
 ```
 
 ### Step 4: Deploy
@@ -83,8 +83,8 @@ Follow the prompts:
 
 ```bash
 vercel env add ANTHROPIC_API_KEY
-vercel env add PASSWORD_KOREAI
-vercel env add PASSWORD_DESCRIPT
+vercel env add PASSWORD_ACME
+vercel env add PASSWORD_NOVALABS
 ```
 
 Paste your values when prompted.
@@ -130,8 +130,8 @@ For subdomain:
 
 Visit your URLs:
 - Home: `https://your-project.vercel.app`
-- Kore.ai: `https://your-project.vercel.app/kore.ai`
-- Descript: `https://your-project.vercel.app/descript`
+- Acme Analytics: `https://your-project.vercel.app/acme.analytics`
+- Nova Labs: `https://your-project.vercel.app/nova.labs`
 
 ## Monitoring & Analytics
 
@@ -162,8 +162,8 @@ In Vercel Dashboard:
 ### Method 2: Vercel CLI
 
 ```bash
-vercel env rm PASSWORD_KOREAI production
-vercel env add PASSWORD_KOREAI production
+vercel env rm PASSWORD_ACME production
+vercel env add PASSWORD_ACME production
 # Enter new password when prompted
 vercel --prod
 ```

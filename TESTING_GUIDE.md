@@ -11,15 +11,15 @@ Once you have your API key configured, try these questions to test the agent:
 4. "What's your biggest weakness?"
 5. "Where do you see yourself in 5 years?"
 
-### Company-Specific Questions (Kore.ai)
-1. "Why are you interested in Kore.ai?"
+### Company-Specific Questions (Acme Analytics)
+1. "Why are you interested in Acme Analytics?"
 2. "How would your database expertise apply to our platform?"
 3. "What excites you about conversational AI?"
 4. "Have you worked with enterprise AI platforms before?"
 5. "What do you think about our three-tier agentic architecture?"
 
-### Company-Specific Questions (Descript)
-1. "Why Descript?"
+### Company-Specific Questions (Nova Labs)
+1. "Why Nova Labs?"
 2. "What do you think about text-based video editing?"
 3. "How would you approach scaling infrastructure for 6M+ creators?"
 4. "What's your experience with real-time media processing?"
@@ -122,9 +122,9 @@ Once basic testing works, try edge cases:
 ```
 $ python agent/cli.py
 
-Select company: 1 (Kore.ai)
+Select company: 1 (Acme Analytics)
 
-INTERVIEWER: Why are you interested in Kore.ai?
+INTERVIEWER: Why are you interested in Acme Analytics?
 
 MARK: [Should mention: 3-tier architecture, enterprise integrations,
       Forrester #1 ranking, alignment with Python/DB skills]
@@ -132,12 +132,12 @@ MARK: [Should mention: 3-tier architecture, enterprise integrations,
 INTERVIEWER: How do you approach brand strategy?
 
 MARK: [Should use the STAR answer from brand_strategy.md, maybe
-      customized with Kore.ai-specific positioning insights]
+      customized with Acme Analytics-specific positioning insights]
 
 INTERVIEWER: Tell me about your database experience
 
 MARK: [Should pull from identity.md technical strengths, give
-      specific examples, tie to Kore.ai's integration needs]
+      specific examples, tie to Acme Analytics's integration needs]
 ```
 
 ## Success Criteria

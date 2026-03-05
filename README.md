@@ -22,8 +22,8 @@ mark-interview-agent/
 │   └── writing_samples/           # (optional) Examples of Mark's writing
 │
 ├── companies/                     # Lightweight context per company (1 page each)
-│   ├── kore_ai.md                 # What Kore.ai does + why Mark is excited
-│   └── descript.md                # What Descript does + why Mark is excited
+│   ├── acme_analytics.md           # What Acme Analytics does + why Mark is excited
+│   └── nova_labs.md                # What Nova Labs does + why Mark is excited
 │
 ├── agent/                         # The engine
 │   ├── engine.py                  # Loads context + calls Claude API
@@ -64,16 +64,25 @@ cp .env.example .env
 
 1. **Edit `core/identity.md`**: Add your background, skills, career goals
 2. **Add standard answers**: Copy `core/standard_answers/_template.md` to create new responses
-3. **Update company files**: Customize `companies/kore_ai.md` and `companies/descript.md`
+3. **Update company files**: Customize `companies/acme_analytics.md` and `companies/nova_labs.md`
 
 ### 4. Run the CLI
 
 ```bash
-cd agent
-python cli.py
+python agent/cli.py
 ```
 
 You'll be prompted to select a company, then you can start asking interview questions!
+
+### 5. Run the Web Interface
+
+```bash
+cd web
+npm install
+npm run dev
+```
+
+This starts the Next.js app at `http://localhost:3000`.
 
 ## Usage Examples
 
@@ -87,21 +96,21 @@ $ python agent/cli.py
 ============================================================
 
 Available companies:
-  1. Descript
-  2. Kore.Ai
+  1. Acme Analytics
+  2. Nova Labs
 
 Select company (enter number): 1
 
-✓ Loading context for Descript...
-✓ Agent ready! You are now interviewing Mark for Descript
+✓ Loading context for Nova Labs...
+✓ Agent ready! You are now interviewing Mark for Nova Labs
 
 ------------------------------------------------------------
-INTERVIEWER: Why are you interested in Descript?
+INTERVIEWER: Why are you interested in Nova Labs?
 
 ------------------------------------------------------------
 MARK: I love what you're doing with text-based video editing.
-The core insight - that editing video should be as simple as
-editing a document - is brilliant. You've abstracted away the
+The core insight — that editing video should be as simple as
+editing a document — is brilliant. You've abstracted away the
 complexity without losing power, which is really hard to do...
 
 [continues with personalized response]
@@ -164,8 +173,8 @@ complexity without losing power, which is really hard to do...
 
 **Example:**
 - Question: "How do you approach brand strategy?"
-- Agent uses: `standard_answers/brand_strategy.md` + `companies/kore_ai.md`
-- Result: Mark's brand philosophy + Kore.ai-specific talking points woven together naturally
+- Agent uses: `standard_answers/brand_strategy.md` + `companies/acme_analytics.md`
+- Result: Mark's brand philosophy + Acme Analytics-specific talking points woven together naturally
 
 ## Configuration
 
@@ -177,7 +186,7 @@ Edit `agent/system_prompt.md` to customize:
 
 ## Future Enhancements (Phase 2)
 
-- **Web interface**: Flask app with company-specific URLs (e.g., `/kore-ai`, `/descript`)
+- **Web interface**: Flask app with company-specific URLs (e.g., `/acme-analytics`, `/nova-labs`)
 - **More standard answers**: Build out a comprehensive answer library
 - **Custom tone per company**: Different energy level for startup vs. enterprise
 - **Interview analytics**: Track which questions are asked most often
@@ -191,7 +200,7 @@ Edit `agent/system_prompt.md` to customize:
 
 **"No company context files found" error:**
 - Make sure you have `.md` files in the `companies/` directory
-- Check that filenames don't have spaces (use underscores: `kore_ai.md`)
+- Check that filenames don't have spaces (use underscores: `acme_analytics.md`)
 
 **Agent responses sound generic:**
 - Add more specific details to `core/identity.md`

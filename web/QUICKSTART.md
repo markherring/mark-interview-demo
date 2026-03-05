@@ -23,8 +23,8 @@ Edit `.env.local` and add your Anthropic API key:
 
 ```env
 ANTHROPIC_API_KEY=sk-ant-your-key-here
-PASSWORD_KOREAI=koreai2026
-PASSWORD_DESCRIPT=descript2026
+PASSWORD_ACME=acme2026
+PASSWORD_NOVALABS=novalabs2026
 ```
 
 **Don't have an Anthropic API key?**
@@ -51,7 +51,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 ## 5. Test the Interface
 
 1. **Home Page**: You should see a landing page with company links
-2. **Click "Kore.ai"**: Enter password `koreai2026` (or your custom password)
+2. **Click "Acme Analytics"**: Enter password `acme2026` (or your custom password)
 3. **Ask a Question**: Try "Walk me through your background"
 4. **Test Suggested Questions**: Click questions from the sidebar
 5. **Export**: Click "Export PDF" to download the conversation
@@ -87,7 +87,7 @@ Check that:
 Verify:
 - Context files exist in `../contexts/` directory
 - Files are named correctly (lowercase with underscores)
-- Example: `kore_ai.md` for Kore.ai company
+- Example: `acme_analytics.md` for Acme Analytics company
 
 ### Styling Not Working
 

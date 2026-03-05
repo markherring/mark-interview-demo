@@ -43,8 +43,8 @@ pip install -r requirements.txt
 - `core/identity.md` - Add your actual background
 
 **Should edit:**
-- `companies/kore_ai.md` - Add role target and contacts
-- `companies/descript.md` - Add role target and contacts
+- `companies/acme_analytics.md` - Add role target and contacts
+- `companies/nova_labs.md` - Add role target and contacts
 
 **Can wait:**
 - Standard answers (already has brand_strategy.md as example)
@@ -63,7 +63,7 @@ Select a company and start testing!
 
 Try these to verify it works:
 
-1. "Why are you interested in Kore.ai?" (or Descript)
+1. "Why are you interested in Acme Analytics?" (or Nova Labs)
 2. "How do you approach brand strategy?"
 3. "Tell me about your technical background"
 
@@ -85,7 +85,7 @@ Try these to verify it works:
 Once basic testing works:
 
 1. **Add more standard answers** - Copy `_template.md` in `core/standard_answers/`
-2. **Add more companies** - Copy `kore_ai.md` template
+2. **Add more companies** - Copy `acme_analytics.md` template
 3. **Refine tone** - Edit `agent/system_prompt.md`
 4. **Practice real questions** - See TESTING_GUIDE.md for full list
 

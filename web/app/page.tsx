@@ -20,18 +20,18 @@ export default function HomePage() {
           <h2 className="text-lg font-semibold text-gray-800">Available Interview Contexts:</h2>
 
           <a
-            href="/kore.ai"
+            href="/acme.analytics"
             className="block p-4 border-2 border-gray-300 rounded-lg hover:border-mark-blue hover:bg-blue-50 transition-colors"
           >
-            <h3 className="font-semibold text-gray-900">Kore.ai</h3>
+            <h3 className="font-semibold text-gray-900">Acme Analytics</h3>
             <p className="text-sm text-gray-600">Enterprise AI platform for conversational AI</p>
           </a>
 
           <a
-            href="/descript"
+            href="/nova.labs"
             className="block p-4 border-2 border-gray-300 rounded-lg hover:border-mark-blue hover:bg-blue-50 transition-colors"
           >
-            <h3 className="font-semibold text-gray-900">Descript</h3>
+            <h3 className="font-semibold text-gray-900">Nova Labs</h3>
             <p className="text-sm text-gray-600">All-in-one video and audio editing platform</p>
           </a>
         </div>
