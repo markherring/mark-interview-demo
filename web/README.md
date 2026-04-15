@@ -1,6 +1,6 @@
-# Mark Herring - Interactive Interview Agent (Web Interface)
+# Your Name - Interactive Interview Agent (Web Interface)
 
-An AI-powered web interface that allows interviewers to ask questions and get personalized responses from Mark Herring's professional background and experience.
+An AI-powered web interface that allows interviewers to ask questions and get personalized responses from Your Name's professional background and experience.
 
 ## Features
 
@@ -38,7 +38,7 @@ ANTHROPIC_API_KEY=sk-ant-...
 
 Replace the placeholder in `components/InterviewHeader.tsx`:
 
-1. Add your photo to `/public/mark-herring.jpg`
+1. Add your photo to `/public/your-name.jpg`
 2. Uncomment the Image component in `InterviewHeader.tsx`
 
 ### 4. Run Development Server
@@ -82,7 +82,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 ### Custom Domain (Optional)
 
 1. Go to Vercel Dashboard → Your Project → Settings → Domains
-2. Add your custom domain (e.g., `interview.markherring.com`)
+2. Add your custom domain (e.g., `interview.yourdomain.com`)
 3. Follow Vercel's instructions to configure DNS
 
 ## Adding New Companies
@@ -120,7 +120,7 @@ web/
 │   ├── PasswordGate.tsx
 │   └── SuggestedQuestions.tsx
 ├── public/               # Static assets
-│   └── mark-herring.jpg  # Your photo (add this)
+│   └── your-name.jpg  # Your photo (add this)
 ├── .env.example          # Environment variable template
 ├── package.json
 └── README.md
@@ -179,5 +179,5 @@ const maxQuestions = 50  // Change this number
 ## Support
 
 For questions or issues:
-- Email: markrherring@gmail.com
-- LinkedIn: [linkedin.com/in/herringmark](https://linkedin.com/in/herringmark)
+- Email: yourname@example.com
+- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)

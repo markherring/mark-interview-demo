@@ -5,8 +5,8 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Mark Herring - Interactive Resume',
-  description: 'AI-powered interview agent for Mark Herring',
+  title: 'Interview Agent - Interactive Resume',
+  description: 'AI-powered interview agent for Interview Agent',
 }
 
 export default function RootLayout({

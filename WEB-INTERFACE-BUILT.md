@@ -110,7 +110,7 @@ See [web/QUICKSTART.md](web/QUICKSTART.md) for details.
 
 Copy your professional headshot:
 ```bash
-cp /path/to/your/photo.jpg web/public/mark-herring.jpg
+cp /path/to/your/photo.jpg web/public/your-name.jpg
 ```
 
 Then uncomment the Image component in `web/components/InterviewHeader.tsx`.
@@ -244,8 +244,8 @@ cat logs/usage.jsonl | jq
 - Test locally first (`npm run dev`)
 
 ### Contact
-- Email: markrherring@gmail.com
-- LinkedIn: [linkedin.com/in/herringmark](https://linkedin.com/in/herringmark)
+- Email: yourname@example.com
+- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
 
 ## What Makes This "Never Seen a Resume Like This Before"
 

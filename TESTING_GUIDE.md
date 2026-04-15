@@ -48,8 +48,8 @@ Once you have your API key configured, try these questions to test the agent:
 ## What to Look For
 
 ### ✅ Good Responses:
-- Uses "I" statements (sounds like Mark speaking)
-- Includes specific examples from past companies (Hortonworks, InfluxData, etc.)
+- Uses "I" statements (sounds like the candidate speaking)
+- Includes specific examples from past companies
 - Blends standard answers with company-specific talking points naturally
 - Direct, candid tone (not corporate-speak)
 - Shows genuine enthusiasm about relevant tech

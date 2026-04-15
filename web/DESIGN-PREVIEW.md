@@ -21,7 +21,7 @@ Visual description of the web interface design.
 │                                                     │
 │            ┌──────────────────────────┐            │
 │            │                          │            │
-│            │    MARK HERRING          │            │
+│            │    YOUR NAME          │            │
 │            │                          │            │
 │            │  Interactive Interview   │            │
 │            │        Agent             │            │
@@ -55,7 +55,7 @@ Visual description of the web interface design.
 ┌─────────────────────────────────────────────────────┐
 │                                                     │
 │            ┌──────────────────────────┐            │
-│            │   MARK HERRING           │            │
+│            │   YOUR NAME           │            │
 │            │   Interactive Interview  │            │
 │            │                          │            │
 │            │  ┌────────────────────┐  │            │
@@ -82,9 +82,9 @@ Visual description of the web interface design.
 │                                                                           │
 │  ┌─────────────────────────────────────────────────────────────────────┐ │
 │  │                                                                       │ │
-│  │  MARK HERRING              [Photo]         ┌─────────────────────┐  │ │
+│  │  YOUR NAME              [Photo]         ┌─────────────────────┐  │ │
 │  │  Chief Marketing Officer      MH           │ Interview Context   │  │ │
-│  │  🔗 linkedin.com/in/herringmark            │     Acme Analytics        │  │ │
+│  │  🔗 linkedin.com/in/yourprofile            │     Acme Analytics        │  │ │
 │  │                                            └─────────────────────┘  │ │
 │  │  ─────────────────────────────────────────────────────────────────  │ │
 │  │  Technically fluent marketing leader with 30+ years building GTM   │ │
@@ -112,8 +112,8 @@ Visual description of the web interface design.
 │  │  │ I've spent 30+ years        ││  │    questions to dive deeper │ │
 │  │  │ building GTM engines...     ││  │                              │ │
 │  │  │                             ││  └──────────────────────────────┘ │
-│  │  │ At InfluxData: $1M → $30M   ││                                   │
-│  │  │ At HiveMQ: $25M → $53M...   ││                                   │
+│  │  │ At DataForge: $5M → $50M     ││                                   │
+│  │  │ At Nextera: doubled pipe...  ││                                   │
 │  │  └─────────────────────────────┘│                                   │
 │  │  11:23 AM                        │                                   │
 │  │                                  │                                   │

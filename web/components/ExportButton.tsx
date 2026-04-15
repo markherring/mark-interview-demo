@@ -28,13 +28,13 @@ export function ExportButton({ messages, company }: ExportButtonProps) {
     // Header
     doc.setFontSize(18)
     doc.setFont('helvetica', 'bold')
-    doc.text('MARK HERRING - Interview Transcript', margin, yPosition)
+    doc.text('YOUR NAME - Interview Transcript', margin, yPosition)
     yPosition += 8
 
     doc.setFontSize(10)
     doc.setFont('helvetica', 'normal')
     doc.setTextColor(10, 102, 194) // LinkedIn blue
-    doc.text('linkedin.com/in/herringmark', margin, yPosition)
+    doc.text('linkedin.com/in/yourprofile', margin, yPosition)
     doc.setTextColor(0, 0, 0) // Reset to black
     yPosition += 10
 
@@ -62,7 +62,7 @@ export function ExportButton({ messages, company }: ExportButtonProps) {
 
       // Role header
       doc.setFont('helvetica', 'bold')
-      const roleText = message.role === 'user' ? 'INTERVIEWER' : 'MARK HERRING'
+      const roleText = message.role === 'user' ? 'INTERVIEWER' : 'YOUR NAME'
       doc.text(roleText, margin, yPosition)
       yPosition += 5
 
@@ -125,7 +125,7 @@ export function ExportButton({ messages, company }: ExportButtonProps) {
       doc.setFont('helvetica', 'italic')
       doc.setTextColor(100, 100, 100)
       doc.text(
-        'This chatbot can make mistakes. Please confirm these answers with the real Mark Herring.',
+        'This chatbot can make mistakes. Please confirm these answers with the real candidate.',
         pageWidth / 2,
         pageHeight - 15,
         { align: 'center' }
@@ -142,7 +142,7 @@ export function ExportButton({ messages, company }: ExportButtonProps) {
     }
 
     // Save
-    const filename = `mark-herring-interview-${company.toLowerCase().replace(/\s+/g, '-')}-${new Date().toISOString().split('T')[0]}.pdf`
+    const filename = `interview-transcript-${company.toLowerCase().replace(/\s+/g, '-')}-${new Date().toISOString().split('T')[0]}.pdf`
     doc.save(filename)
   }
 

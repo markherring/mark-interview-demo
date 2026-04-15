@@ -1,6 +1,6 @@
 # Deployment Guide for Vercel
 
-This guide will walk you through deploying your Mark Herring Interview Agent to Vercel.
+This guide will walk you through deploying your Your Name Interview Agent to Vercel.
 
 ## Prerequisites
 
@@ -101,13 +101,13 @@ vercel --prod
 
 After deployment, add your professional photo:
 
-1. Upload `mark-herring.jpg` to the `/public` folder
+1. Upload `your-name.jpg` to the `/public` folder
 2. In `components/InterviewHeader.tsx`, uncomment the Image component:
 
 ```tsx
 <Image
-  src="/mark-herring.jpg"
-  alt="Mark Herring"
+  src="/your-name.jpg"
+  alt="Your Name"
   fill
   className="object-cover"
 />
@@ -118,7 +118,7 @@ After deployment, add your professional photo:
 ### 2. Custom Domain (Optional)
 
 1. Go to Vercel Dashboard → Your Project → Settings → Domains
-2. Add your domain (e.g., `interview.markherring.com`)
+2. Add your domain (e.g., `interview.yourdomain.com`)
 3. Configure DNS according to Vercel's instructions
 
 For subdomain:
@@ -236,4 +236,4 @@ Set up billing alerts in your Anthropic account.
 Questions about deployment?
 - Vercel Docs: [vercel.com/docs](https://vercel.com/docs)
 - Anthropic API Docs: [docs.anthropic.com](https://docs.anthropic.com)
-- Email Mark: markrherring@gmail.com
+- Email Mark: yourname@example.com

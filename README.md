@@ -1,228 +1,133 @@
-# Mark's Interview Agent
+# AI Interview Agent
 
-An AI agent that represents Mark Herring in interview contexts. Interviewers can ask questions and get authentic, personalized responses based on Mark's background, tailored to specific companies.
+An AI agent that represents you in interview contexts. Hiring managers ask questions and get authentic, company-specific responses based on your real experience, in your voice.
 
-## What This Does
+**Built by a CMO, not an engineer.** I built this with Claude Code to prepare for executive interviews. The architecture is simple: markdown files for your content, Python for the engine, Next.js for the web interface. No database, no framework bloat. Just flat files that go directly into Claude's context window.
 
-- **Personalized responses**: Answers interview questions as Mark would, using his real experience and communication style
-- **Company-specific**: Tailors responses based on research about the target company
-- **Authentic voice**: Direct, candid, example-driven - not generic chatbot responses
-- **Reusable answers**: Standard STAR-formatted responses that work across companies
-- **Easy to extend**: Add new companies in seconds, add new standard answers anytime
+## What It Does
 
-## Architecture (Simplified)
+- **Answers as you.** Loads your career history, standard answers, and communication style. Responds to interview questions in your voice, not a generic chatbot voice.
+- **Company-specific.** Each company gets its own context file with research, talking points, and role details. The agent blends your answers with company context automatically.
+- **Add a company in minutes.** One markdown file. The agent handles the rest.
+- **Two interfaces.** CLI for testing, Next.js web app for production (deployed on Vercel with password-protected company URLs).
+
+## Architecture
 
 ```
-mark-interview-agent/
-├── core/                          # Mark's identity (reusable across companies)
-│   ├── identity.md                # Background, skills, values, style
-│   ├── standard_answers/          # STAR-formatted responses to common questions
-│   │   ├── brand_strategy.md      # How Mark approaches brand/positioning
+interview-agent/
+├── core/                          # Your identity (reusable across companies)
+│   ├── identity.md                # Background, skills, values, communication style
+│   ├── standard_answers/          # Prepared responses to common interview questions
+│   │   ├── brand_strategy.md      # Example: how you approach brand/positioning
+│   │   ├── technical-background.md # Example: your technical credibility story
 │   │   └── _template.md           # Template for adding new answers
-│   └── writing_samples/           # (optional) Examples of Mark's writing
+│   └── reference/                 # Deep-dive docs for follow-up questions
+│       ├── expanded-work-history.md
+│       └── ai-skills.md
 │
-├── companies/                     # Lightweight context per company (1 page each)
-│   ├── acme_analytics.md           # What Acme Analytics does + why Mark is excited
-│   └── nova_labs.md                # What Nova Labs does + why Mark is excited
+├── companies/                     # One file per target company
+│   ├── acme_analytics.md          # Company research + your fit + talking points
+│   ├── nova_labs.md               # Same structure, different company
+│   └── _template.md               # Template for adding new companies
 │
 ├── agent/                         # The engine
-│   ├── engine.py                  # Loads context + calls Claude API
-│   ├── cli.py                     # Terminal chatbot
-│   └── system_prompt.md           # Master prompt template
+│   ├── engine.py                  # Context loading, prompt assembly, Claude API
+│   ├── cli.py                     # Terminal interface for testing
+│   └── system_prompt.md           # Master prompt template with placeholders
+│
+├── web/                           # Next.js web interface
+│   ├── app/                       # Pages and API routes
+│   └── components/                # UI components (header, chat, password gate)
 │
 ├── requirements.txt
 ├── .env.example
 └── README.md
 ```
 
-**Key principle:** Standard answers are in `core/`, company customization is lightweight. The agent blends them together.
+**Key principle:** Your identity and standard answers live in `core/` and work across every company. Company files are lightweight context that the agent blends in. Adding a new company does not require touching your core content.
+
+## How It Works
+
+1. **Context loading.** The engine reads your identity, all standard answers, and the selected company context.
+2. **Prompt assembly.** Everything gets combined into a system prompt with response rules (word limits, formatting, tone).
+3. **Conversation.** The interviewer asks a question. The agent checks your standard answers for relevant material, pulls in company context, and responds in your voice.
+4. **Blending.** If someone asks "How do you approach brand strategy?", the agent uses your `brand_strategy.md` answer and weaves in the specific company's market, competitors, and challenges.
+
+## Fastest Path: Use the Setup Prompt
+
+Don't want to fill in every file manually? See **[SETUP-PROMPT.md](SETUP-PROMPT.md)**. Paste your resume into Claude, and it generates your identity file, a career background answer, and a company context file. You go from fork to working agent in about 30 minutes.
 
 ## Quick Start
 
-### 1. Install Dependencies
+### 1. Install
 
 ```bash
-# Create virtual environment (recommended)
 python3 -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-
-# Install requirements
+source venv/bin/activate
 pip install -r requirements.txt
 ```
 
 ### 2. Set Up API Key
 
 ```bash
-# Copy example env file
 cp .env.example .env
-
-# Edit .env and add your Anthropic API key
-# Get key from: https://console.anthropic.com/settings/keys
+# Add your Anthropic API key to .env
 ```
 
-### 3. Customize Your Content
+### 3. Add Your Content
 
-1. **Edit `core/identity.md`**: Add your background, skills, career goals
-2. **Add standard answers**: Copy `core/standard_answers/_template.md` to create new responses
-3. **Update company files**: Customize `companies/acme_analytics.md` and `companies/nova_labs.md`
+1. Edit `core/identity.md` with your background, skills, and career goals
+2. Add standard answers by copying `core/standard_answers/_template.md`
+3. Create company files by copying `companies/_template.md`
 
-### 4. Run the CLI
+The example files (Acme Analytics, Nova Labs) show the format with fictional content. Replace with your own.
+
+### 4. Run
 
 ```bash
+# CLI (for testing)
 python agent/cli.py
+
+# Web interface
+cd web && npm install && npm run dev
 ```
 
-You'll be prompted to select a company, then you can start asking interview questions!
+## Adding a Company
 
-### 5. Run the Web Interface
+1. Copy `companies/_template.md` to `companies/new_company.md`
+2. Fill in: company overview, competitive landscape, role details, why you are excited, talking points
+3. Run the CLI. Your new company appears in the list.
 
-```bash
-cd web
-npm install
-npm run dev
-```
+That is it. No code changes needed.
 
-This starts the Next.js app at `http://localhost:3000`.
+## Adding a Standard Answer
 
-## Usage Examples
+1. Copy `core/standard_answers/_template.md` to `core/standard_answers/your_topic.md`
+2. Write your answer in first person, as you would actually say it
+3. The agent loads it automatically
 
-### CLI Mode
+**Topics worth covering:** 90-day plan, career background, hiring priorities, diagnostic methodology, technical credibility, leadership style, biggest failure, why you are looking.
 
-```
-$ python agent/cli.py
+## Design Decisions
 
-============================================================
-  MARK'S INTERVIEW AGENT - CLI
-============================================================
+**Markdown, not a database.** Content goes directly into Claude's context window. No retrieval layer, no embeddings, no vector search. Just files. This means you can edit an answer in any text editor and the agent picks it up immediately.
 
-Available companies:
-  1. Acme Analytics
-  2. Nova Labs
+**Simple prompt engineering.** The system prompt enforces response rules: 150-250 words, bold label + one sentence per point, no filler. This keeps the agent concise and interview-ready instead of dumping everything it knows.
 
-Select company (enter number): 1
-
-✓ Loading context for Nova Labs...
-✓ Agent ready! You are now interviewing Mark for Nova Labs
-
-------------------------------------------------------------
-INTERVIEWER: Why are you interested in Nova Labs?
-
-------------------------------------------------------------
-MARK: I love what you're doing with text-based video editing.
-The core insight — that editing video should be as simple as
-editing a document — is brilliant. You've abstracted away the
-complexity without losing power, which is really hard to do...
-
-[continues with personalized response]
-```
-
-### Available Commands in CLI
-
-- `/help` - Show available commands
-- `/context` - Show loaded context summary
-- `/prompt` - Show the full system prompt being sent to Claude
-- `/quit` - Exit
-
-## Adding Content
-
-### Add a New Company
-
-1. Create a new file: `companies/new_company.md`
-2. Use this structure:
-
-```markdown
-# Company Name - Company Context
-
-## Company Overview
-[What they do, their products]
-
-## Why Mark is Excited
-[Specific reasons Mark is interested]
-
-## Key Talking Points
-- "Point about their tech that connects to Mark's background"
-- "Another relevant connection"
-
-## Role Target
-[The role Mark is targeting]
-```
-
-3. Run the CLI - your new company will appear in the list!
-
-### Add a New Standard Answer
-
-1. Copy the template: `cp core/standard_answers/_template.md core/standard_answers/your_topic.md`
-2. Fill in using STAR format (Situation, Task, Action, Result)
-3. The agent will automatically load it
-
-**Suggested topics:**
-- Technical challenge you've solved
-- Leadership style
-- Database architecture decision
-- Conflict resolution
-- Biggest achievement
-- Biggest failure / learning
-- Why you're looking for a new role
-
-## How It Works
-
-1. **Context Loading**: Agent reads your identity, the company context, and all standard answers
-2. **Prompt Assembly**: Combines everything into a system prompt for Claude
-3. **Conversation**: Interviewer asks a question → Agent responds as Mark → Maintains context throughout
-4. **Blending**: Standard answers are customized on-the-fly based on company context
-
-**Example:**
-- Question: "How do you approach brand strategy?"
-- Agent uses: `standard_answers/brand_strategy.md` + `companies/acme_analytics.md`
-- Result: Mark's brand philosophy + Acme Analytics-specific talking points woven together naturally
-
-## Configuration
-
-Edit `agent/system_prompt.md` to customize:
-- How the agent communicates
-- Tone guidelines
-- What to do/not do
-- Edge case handling
-
-## Future Enhancements (Phase 2)
-
-- **Web interface**: Flask app with company-specific URLs (e.g., `/acme-analytics`, `/nova-labs`)
-- **More standard answers**: Build out a comprehensive answer library
-- **Custom tone per company**: Different energy level for startup vs. enterprise
-- **Interview analytics**: Track which questions are asked most often
-
-## Troubleshooting
-
-**"No API key configured" error:**
-- Make sure you've created `.env` file (copy from `.env.example`)
-- Add your Anthropic API key to the `.env` file
-- API key should start with `sk-ant-api03-`
-
-**"No company context files found" error:**
-- Make sure you have `.md` files in the `companies/` directory
-- Check that filenames don't have spaces (use underscores: `acme_analytics.md`)
-
-**Agent responses sound generic:**
-- Add more specific details to `core/identity.md`
-- Make sure standard answers use concrete examples
-- Update company files with specific talking points
+**Password-protected company URLs.** The web interface uses per-company passwords so you can share a specific link with a hiring manager without exposing other companies.
 
 ## Project Philosophy
 
-**Simple > Complex**: This project intentionally avoids over-engineering. It's flat markdown files + Python, not a database with a web framework. Why? Because:
+This project intentionally avoids over-engineering. It is flat markdown files + Python + a Next.js frontend. Why?
 
-1. **Content goes directly into Claude's context** - no need for DB queries
-2. **Easy to edit** - just open a markdown file
-3. **Fast to spin up new companies** - copy a file, edit it, done
-4. **Version controllable** - track changes with git
-5. **Easy to review** - see exactly what the agent knows
+1. **Easy to edit.** Open a markdown file, change it, done.
+2. **Fast to add companies.** Copy a file, fill it in, run.
+3. **Version controllable.** Track changes with git.
+4. **Easy to review.** See exactly what the agent knows about you.
+5. **No vendor lock-in.** Switch from Claude to any LLM by changing one API call.
 
-**Focus on authenticity**: The goal isn't to pass a Turing test, it's to sound like Mark in a real interview.
+The goal is not to pass a Turing test. It is to give hiring managers an authentic preview of how you think, grounded in your real experience.
 
 ## License
 
-Personal project - use however you want.
-
----
-
-**Built by Mark Herring** | markrherring@gmail.com
+MIT. Use however you want.

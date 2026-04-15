@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Mark's Interview Agent - CLI Interface
+Interview Agent - CLI Interface
 
 Terminal-based chatbot for testing interview responses.
 """
@@ -12,9 +12,9 @@ from engine import InterviewAgent
 def print_header():
     """Print welcome header"""
     print("\n" + "="*60)
-    print("  MARK'S INTERVIEW AGENT - CLI")
+    print("  INTERVIEW AGENT - CLI")
     print("="*60)
-    print("\nThis agent represents Mark Herring in interview contexts.")
+    print("\nThis agent represents the candidate in interview contexts.")
     print("Ask interview questions and get authentic responses.\n")
 
 
@@ -52,10 +52,10 @@ def print_interviewer_prompt():
     print("INTERVIEWER: ", end='', flush=True)
 
 
-def print_mark_response(response: str):
-    """Print Mark's response"""
+def print_agent_response(response: str):
+    """Print agent response"""
     print("\n" + "-"*60)
-    print(f"MARK: {response}")
+    print(f"CANDIDATE: {response}")
     print("-"*60)
 
 
@@ -86,7 +86,7 @@ def run_cli():
     print(f"\n✓ Loading context for {display_name}...")
     agent.start_conversation(company)
 
-    print(f"✓ Agent ready! You are now interviewing Mark for {display_name}")
+    print(f"✓ Agent ready! You are now interviewing the candidate for {display_name}")
     print("\nCommands:")
     print("  /help     - Show this help")
     print("  /context  - Show loaded context summary")
@@ -155,7 +155,7 @@ def run_cli():
                 continue
 
             response = agent.send_message(user_input)
-            print_mark_response(response)
+            print_agent_response(response)
 
         except KeyboardInterrupt:
             print("\n\nExiting...")

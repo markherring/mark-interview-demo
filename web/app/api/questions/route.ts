@@ -6,8 +6,8 @@ import { join } from 'path'
 const DEFAULT_QUESTIONS = {
   'Experience & Background': [
     'Walk me through your background',
-    'What are your biggest accomplishments at HiveMQ?',
-    'How did you scale InfluxData from $1M to $30M ARR?',
+    'What are your biggest accomplishments in your most recent role?',
+    'Tell me about a time you scaled revenue significantly',
     'Tell me about your experience with PLG + enterprise motions',
   ],
   'GTM Strategy & Execution': [

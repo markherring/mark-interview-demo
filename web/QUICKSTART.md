@@ -35,7 +35,7 @@ PASSWORD_NOVALABS=novalabs2026
 
 ## 3. Add Your Photo (Optional)
 
-1. Copy your professional headshot to `public/mark-herring.jpg`
+1. Copy your professional headshot to `public/your-name.jpg`
 2. Open `components/InterviewHeader.tsx`
 3. Find the commented-out `<Image>` component
 4. Uncomment it and comment out the placeholder div
@@ -117,7 +117,7 @@ web/
 │   ├── SuggestedQuestions.tsx ← Question sidebar
 │   └── ExportButton.tsx       ← PDF export
 ├── public/
-│   └── mark-herring.jpg       ← Your photo (add this!)
+│   └── your-name.jpg       ← Your photo (add this!)
 └── .env.local                 ← Your API key (create this!)
 ```
 
@@ -145,4 +145,4 @@ Once everything works locally, follow the [DEPLOYMENT.md](DEPLOYMENT.md) guide t
 
 - Check [README.md](README.md) for detailed documentation
 - See [DEPLOYMENT.md](DEPLOYMENT.md) for deployment help
-- Email: markrherring@gmail.com
+- Email: yourname@example.com

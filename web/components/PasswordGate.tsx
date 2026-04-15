@@ -41,7 +41,7 @@ export function PasswordGate({ company, onAuthenticated }: PasswordGateProps) {
     <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center p-6">
       <div className="max-w-md w-full bg-white rounded-lg shadow-xl p-8">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold text-gray-900 mb-2">MARK HERRING</h1>
+          <h1 className="text-3xl font-bold text-gray-900 mb-2">YOUR NAME</h1>
           <p className="text-gray-600">Interactive Interview Agent</p>
         </div>
 
@@ -85,7 +85,7 @@ export function PasswordGate({ company, onAuthenticated }: PasswordGateProps) {
         <div className="mt-8 pt-6 border-t border-gray-200">
           <p className="text-xs text-gray-500 text-center">
             This is a personalized interview experience powered by AI.
-            The password was shared with you by Mark Herring.
+            The password was shared with you by the candidate.
           </p>
         </div>
       </div>

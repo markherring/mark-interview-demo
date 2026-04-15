@@ -1,157 +1,81 @@
 # Acme Analytics - Company Context
 
 ## Company Overview
+
 | Field | Detail |
 |---|---|
 | **Website** | https://acmeanalytics.example.com |
 | **Founded** | 2013 |
 | **HQ** | Orlando, FL |
-| **Global Offices** | India, UK, Japan, South Korea, Middle East, Europe |
-| **Employees** | ~1,000 (tripled since 2021) |
-| **Revenue** | $100M+ ARR (130% YoY growth reported mid-2024) |
-| **Valuation** | $1.5B (as of Series D, Jan 2024) |
-| **Total Funding** | ~$296M across 8 rounds |
-| **Latest Round** | Private equity round (Jan 2026) |
-| **Series D** | $150M (Jan 2024) |
-| **Bay Area Office** | San Mateo, CA |
+| **Employees** | ~1,000 |
+| **Revenue** | $100M+ ARR (130% YoY growth) |
+| **Valuation** | $1.5B (Series D) |
 | **Category** | Enterprise Agentic / Conversational AI Platform |
 | **Verticals** | Financial services, healthcare, retail |
-| **Horizontals** | IT, HR, recruiting workflows |
 
-**What they do:** Enterprise platform for building, deploying, and orchestrating AI agents across service, work, and process automation. No-code + pro-code. Multi-agent orchestration engine. Omnichannel (30+ digital and voice channels).
+**What they do:** Enterprise platform for building, deploying, and orchestrating AI agents across service, work, and process automation. No-code + pro-code. Multi-agent orchestration. Omnichannel (30+ digital and voice channels).
 
-**Evolution:**
-- Original strength: early leader in conversational AI
-- Pivoted away from "chatbot" positioning to avoid generative AI commoditization
-- Rebuilt product for agentic AI applications (service, work, process)
-- Strategy now stable after multiple repositioning cycles
-
-**Key customers:** Major financial services, healthcare, and telecom brands. 250+ logos, 400+ deployments.
+**Key customers:** Major financial services, healthcare, and telecom brands. 250+ logos.
 
 ---
 
-## Core Product: XO Platform
-Low-code platform for AI agent development with two paradigms:
-- **Dialog Agents (Orchestrated Autonomy):** Powered by DialogGPT and Agent Node. Structured flow approach with dynamic conversational experience. Handles multi-turn interactions, intent recognition, autonomous info extraction. Somewhat deterministic but adapts to input variations.
-- **AI Agents (Full Autonomy):** Full autonomy with deep contextual understanding. Goal-oriented, stateful, with planning capability. Reasoning capabilities and fluid, human-like interactions.
+## Core Product
 
-### Technical Architecture (Three-Tier Agentic)
-1. **Foundation Tier** — Memory and knowledge management
-2. **Workflow Tier** — Turns understanding into structured plans
-3. **Autonomous Tier** — Executes plans while feeding new insights back into memory
-
-**Agent Loop:** Perception > Reasoning > Planning > Action > Verification > Learning
-
-### Key Capabilities
-- **Multi-Agent Orchestration & Routing** — Single unified interface, DialogGPT-powered context-aware routing
-- **Search AI (Agentic RAG)** — Autonomous agent capabilities combined with RAG; breaks down complex queries, retrieves from specific sources, generates contextual answers
-- **Memory & Context** — Short-term (conversation context) + long-term (user preferences, interaction history) memory management
-- **100+ pre-built enterprise integrations** (Salesforce, SAP, Epic, etc.) + visual tools for custom integrations
-- **Developer Tools:** Model Hub (connect AI models), Prompt Studio (optimize prompts), Evaluation Studio (real-time performance)
-- **Multi-channel:** 30+ digital channels, Voice Gateways, third-party IVR
-- **Enterprise guardrails:** HIPAA, GDPR, financial services compliance, access controls, audit trails, data leakage prevention
+**Low-code platform for AI agent development:**
+- Multi-agent orchestration and routing
+- Search AI (agentic RAG)
+- Memory and context management
+- 100+ pre-built enterprise integrations
+- Enterprise guardrails (HIPAA, GDPR, financial services compliance)
 
 ---
 
-## Analyst Recognition (Massively Under-Leveraged — Key Opportunity)
-- **Gartner MQ Leader** — Conversational AI Platforms (2022, 2023, 2025) — highest "Ability to Execute" in 2025
-- **Forrester Wave Leader** — Conversational AI for Customer Service (Q2 2024) — highest "Current Offering" score
-- **Forrester Wave Leader** — Cognitive Search Platforms (Q4 2025) — highest score across 11 of 21 criteria, #1 in strategy
-- **Gartner EMQ Leader** — Generative AI Engineering and Productivity Tools
-- Leader in Everest PEAK Matrix, IDC MarketScape, ISG Provider Lens, Aragon Research Globe, G2 Crowd
+## Analyst Recognition (Under-Leveraged)
+- Gartner MQ Leader (multiple years)
+- Forrester Wave Leader (multiple categories)
+- Highest scores across multiple analyst evaluations
 
 ---
 
 ## Competitive Landscape
-- **Direct:** Sierra, Yellow.ai, Cognigy (now NiCE), PolyAI, Decagon, Ada
-- **Platform threat:** ServiceNow (acquired Moveworks), Salesforce (Agentforce), Microsoft, Amazon Lex, Google Dialogflow
-- **Acme Analytics differentiator:** Open platform (LLM-agnostic), enterprise-grade governance, full lifecycle (build > deploy > orchestrate), vertical depth
+- **Direct:** Sierra, Yellow.ai, Cognigy, PolyAI, Ada
+- **Platform threat:** ServiceNow, Salesforce (Agentforce), Microsoft, Amazon, Google
+- **Differentiator:** Open platform (LLM-agnostic), enterprise governance, full lifecycle
 
 ---
 
-## Organization & Key People
-
-| Name | Role | Notes |
-|---|---|---|
-| **The CEO** | Founder & CEO | Serial founder. Strong personality. Loves marketing involvement. |
-| **The President** | President & COO | Former Fortune 500 CIO. Joined mid-2024. |
-| **The CTO** | CTO & Head of Product | |
-| **The Chief Growth Officer** | Chief Growth Officer | Former enterprise AI company exec (~10 yrs). McKinsey background. Key stakeholder / gatekeeper. |
-| **The Sr Marketing Advisor** | Sr Marketing Advisor | Former multi-time CMO. Hands-on gap-filler. Wants a true CMO to take over. |
-| **The External Advisor** | Advisor | Former CMO at well-known SaaS companies. Ongoing advisor. Wants to partner with new CMO. |
-| **The Interim CMO** | Interim CMO | UK-based. Works closely with the advisor team. |
-| **The Chief of Staff** | Chief of Staff | Previous colleague — referred me to the company. |
-
----
-
-## Role Target: Chief Marketing Officer
-
-
-### Interview Log
-- 2026-01-03 - Spoke with the Chief of Staff who introduced me. Previous colleague.
-- 2026-01-21 — Intro: Mark Herring <> the Chief Growth Officer
-- 2026-01-26 — The External Advisor & Mark
-- 2026-01-29 — The Sr Marketing Advisor & Mark
-
-### Office
-Mark is Bay Area-based and comfortable committing to 2x/week in the San Mateo office. Open to discussing cadence as the role evolves.
+## Role Target: CMO
 
 ### Top Problems to Solve
-1. **Brand & Awareness** — Zero Bay Area visibility. Orlando HQ + east coast investors = no tech ecosystem presence. Need analyst-led credibility, not hype.
-2. **Pipeline Conversion** — Not purely a TOFU problem. Breakdown at MDR/handoff layer. Leads sitting untouched.
-3. **Messaging Discipline** — Homepage changes with "wind and whim." Over-broad narrative ("we do everything"). Gartner leadership buried. Need to define who Acme Analytics is and hold for a year.
-4. **Execution Consistency** — Stop restarting narrative every few months. Focus, hold the line.
-5. **ABM Muscle** — Currently opportunistic. Need disciplined, hyper-targeted ABM motion for P1-P4 accounts.
+1. **Brand & Awareness** — Zero visibility in key tech markets despite strong product.
+2. **Pipeline Conversion** — Breakdown at handoff layer. Leads sitting untouched.
+3. **Messaging Discipline** — Homepage changes too frequently. Need to pick a lane and hold.
+4. **ABM Muscle** — Currently opportunistic. Need disciplined P1-P4 targeting.
 
-### What They Need in a CMO
-- Scrappy operator who can work with lean budgets (program budget is below industry benchmark for $100M+ ARR, but Mark has operated effectively in this range)
+### What They Need
+- Scrappy operator who can work with lean budgets
 - Messaging discipline and clarity-first approach
-- Customer-centric, trust-based marketing (not flashy enterprise event spam)
-- Comfortable fixing adjacent problems (BDR, enablement, execution)
-- Can educate and partner with a strong CEO personality
+- Can fix adjacent problems (BDR, enablement, execution)
 - Executive alignment across sales, product, board
-- Bay Area credibility and network
-
-### What's NOT Broken
-- Product quality and scale
-- Customer traction and enterprise proof points
-- Leadership openness to change
-- Analyst recognition (massively under-leveraged)
 
 ---
 
-## Why Mark is Excited
-- **Deeply technical platform at enterprise scale** — Not a chatbot wrapper. Real agentic architecture, multi-agent orchestration, enterprise-grade governance. This is a serious product with serious customers processing hundreds of millions of interactions per year.
-- **Agentic AI is the next platform shift** — Acme Analytics is positioned at the center of where enterprise AI is heading. The category is forming right now and this company has the product, the customers, and the analyst validation to win it.
-- **The marketing problem is solvable and familiar** — Messaging discipline, pipeline conversion, ABM, leveraging analyst credibility, translating a complex platform into clear vertical GTM. This is exactly what Mark has done at InfluxData, Teleport, HiveMQ, and Pachyderm.
-- **Under-leveraged analyst recognition** — Gartner MQ Leader three times, Forrester Wave Leader multiple times, and none of it is visible in the market. That's a massive unlock waiting to happen.
-- **Scrappy, execution-focused environment** — Mark knows how to make lean budgets work through precision: ABM over spray-and-pray, analyst leverage over event bloat, customer marketing over flashy campaigns.
-- **Strong advisory bench** — The external advisor (former SaaS CMO) wants to partner. The Sr Marketing Advisor has been holding things together and wants a real CMO to take over. The support structure is there.
+## Why You Are Excited
 
----
+[Write 3-5 bullet points. Ground each in your actual experience.]
 
-## Mark's Positioning (What Has Resonated)
-- Scrappy operator, not budget-dependent
-- Clarity first, programs second
-- Deep experience translating technical platforms into vertical GTM
-- Anti-hype, anti-gobbledygook positioning
-- Trust-first, SME-driven content strategy
-- Strong alignment on experimentation, focus, and saying "no"
-- Comfortable fixing BDR, enablement, and execution gaps
-- External advisor independently validated as "right style of CMO"
+- **Example:** "The analyst recognition is extraordinary and completely buried. That's the first thing I'd surface."
+- **Example:** "I've spent my career taking complex technical platforms and turning them into clear positioning and predictable pipeline."
 
 ---
 
 ## Key Talking Points
-- "The analyst recognition is extraordinary — Gartner Leader three times, Forrester Leader multiple times — and it's completely buried. That's the first thing I'd surface and anchor all positioning around."
-- "I've spent my career taking complex, deeply technical platforms and turning them into clear positioning and predictable pipeline. That's exactly what Acme Analytics needs right now."
-- "Messaging discipline means picking a lane and holding it for a year, not changing the homepage every quarter. I've done this at InfluxData, Teleport, and HiveMQ — define who you are, hold the line, let the market catch up."
-- "Pipeline conversion breakdowns at the MDR/handoff layer are fixable. I've rebuilt SDR/BDR orgs and pipeline handoff processes at Teleport and InfluxData — this is operational, not strategic."
-- "A lean budget means precision — ABM into P1-P4 accounts, analyst-led credibility, customer marketing. I know how to make lean budgets work, and I know when they need to scale."
-- "The agentic AI category is forming right now. Acme Analytics has the product depth and enterprise proof points to own it — but only if marketing tells that story clearly and consistently."
+
+[Write 4-6 talking points connecting your experience to their situation.]
+
+- "Example: Messaging discipline means picking a lane and holding it for a year, not changing the homepage every quarter."
+- "Example: Pipeline conversion breakdowns at the handoff layer are fixable. I've rebuilt these processes before."
 
 ---
 
-
-
-*Note: This file provides company-specific context for the agent. Blend with Mark's Professional Identity file to generate authentic, informed responses to interview questions and prep scenarios.*
+*Note: This file provides company-specific context. The agent blends it with your identity and standard answers to generate authentic, informed responses.*
